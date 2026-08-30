@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Placeholder favicon — regenerate from the real logo.png when available -->
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4FA3FF"/>
+      <stop offset="1" stop-color="#1565FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#10254F"/>
+  <path d="M8 44c10-6 22-6 32 0s14 4 16-2" fill="none" stroke="url(#g)" stroke-width="4" stroke-linecap="round"/>
+  <text x="32" y="34" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">T.H</text>
+</svg>

@@ -1,0 +1,552 @@
+﻿<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+  <!-- Stop the browser caching this HTML file. Without these, Chrome keeps
+       serving an old copy of the page and edits appear not to take effect
+       no matter how many times you refresh. -->
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+
+  <!-- ===== SEO ===== -->
+  <title>T.H Clean Pro | ניקיון מקצועי למשרדים, בתים ועסקים באשקלון והסביבה</title>
+  <meta name="description" content="T.H Clean Pro - שירותי ניקיון מקצועיים למשרדים, שטיחים וריפודים, מקומות מסחריים ובתים באשקלון והסביבה. איכות ואמינות שלא מתפשרת.">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="T.H Clean Pro | ניקיון מקצועי למשרדים, בתים ועסקים">
+  <meta property="og:description" content="שירותי ניקיון מקצועיים למשרדים, שטיחים וריפודים, מקומות מסחריים ובתים. איכות ואמינות שלא מתפשרת.">
+  <meta property="og:image" content="assets/images/hero-poster.jpg">
+  <meta property="og:locale" content="he_IL">
+
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+  <!-- Fonts: Heebo (Hebrew) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- NOTE: the ?v= number is a cache-buster. Whenever you edit style.css or
+       main.js, bump it (v=4, v=5...) so browsers never serve a stale file. -->
+  <link rel="stylesheet" href="css/style.css?v=13">
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVBAR
+       ============================================================ -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner container">
+
+      <!-- Logo — TODO: replace text placeholder with <img src="assets/images/logo.png" alt="T.H Clean Pro"> -->
+      <a href="#hero" class="navbar__logo" aria-label="T.H Clean Pro — חזרה לראש העמוד">
+        <span class="logo-mark" aria-hidden="true">T.H</span>
+        <span class="logo-text">CLEAN&nbsp;PRO</span>
+      </a>
+
+      <nav class="navbar__nav" id="navMenu" aria-label="ניווט ראשי">
+        <ul class="navbar__links">
+          <li><a href="#about" class="nav-link">מי אנחנו</a></li>
+          <li><a href="#services" class="nav-link">שירותים</a></li>
+          <li><a href="#process" class="nav-link">איך זה עובד</a></li>
+          <li><a href="#testimonials" class="nav-link">לקוחות ממליצים</a></li>
+          <li><a href="#contact" class="nav-link">צור קשר</a></li>
+        </ul>
+        <a href="tel:+972502543069" class="btn btn--primary navbar__cta">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+          <span>התקשרו עכשיו</span>
+        </a>
+      </nav>
+
+      <button class="navbar__hamburger" id="hamburger" aria-label="פתיחת תפריט ניווט" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         HERO — full-bleed looping video, no scroll pinning.
+         Simple and bulletproof: the video always covers the frame,
+         the copy always sits centred on top of it.
+         ============================================================ -->
+    <section class="hero" id="hero">
+
+      <!-- Hero background: SCROLL-CONTROLLED video.
+           It does not autoplay. main.js pins this section and maps the
+           scroll position onto the video's currentTime, so scrolling
+           moves the footage forward frame by frame and scrolling back
+           rewinds it. The files are re-encoded with every frame as a
+           keyframe, which is what makes that seeking instant and smooth.
+           The phone gets a lighter 640px copy. -->
+      <!-- No <source> children on purpose: the `media` attribute on <source>
+           inside <video> is ignored by browsers (they just take the first
+           one), so main.js picks the right file from these data- attributes
+           and assigns it. preload="none" keeps the wrong file from being
+           downloaded before that choice is made. -->
+      <video class="hero__video" id="heroVideo"
+             muted playsinline preload="none" disablepictureinpicture
+             poster="assets/images/hero-poster.jpg" aria-hidden="true"
+             data-src-desktop="assets/video/hero-scroll.mp4"
+             data-src-mobile="assets/video/hero-scroll-mobile.mp4"></video>
+
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <div class="hero__content container" id="heroContent">
+        <p class="hero__eyebrow" data-hero-anim>T.H CLEAN PRO</p>
+        <h1 class="hero__title" data-hero-anim>ניקיון מקצועי<br>ברמה אחרת</h1>
+        <p class="hero__subtitle" data-hero-anim>
+          איכות ואמינות שלא מתפשרת — משרדים, שטיחים וריפודים,
+          מקומות מסחריים ובתים.
+        </p>
+        <div class="hero__ctas" data-hero-anim>
+          <a href="#contact" class="btn btn--primary btn--lg">קבלו הצעת מחיר חינם</a>
+          <a href="tel:+972502543069" class="btn btn--outline btn--lg">התקשרו עכשיו</a>
+        </div>
+        <ul class="hero__badges" data-hero-anim>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9 12.5 11 15l4.5-5.5M12 3 4.5 6v5c0 4.5 3 8.5 7.5 10 4.5-1.5 7.5-5.5 7.5-10V6L12 3z"/></svg>
+            <span>עוסק מורשה</span>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></g></svg>
+            <span>אשקלון והסביבה</span>
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2.5"/></g></svg>
+            <span>זמינות וגמישות</span>
+          </li>
+        </ul>
+      </div>
+
+      <a href="#about" class="hero__scroll-hint" id="heroScrollHint" aria-label="גלילה מטה">
+        <span class="scroll-mouse" aria-hidden="true"><span class="scroll-wheel"></span></span>
+      </a>
+    </section>
+
+    <!-- ============================================================
+         ABOUT / WHY US
+         ============================================================ -->
+    <section class="about section section--light" id="about">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="section-eyebrow">הכירו אותנו</p>
+          <h2 class="section-title">מי אנחנו</h2>
+        </div>
+
+        <p class="about__text" data-reveal>
+          T.H Clean Pro הוא עסק לניקיון מקצועי המספק פתרונות ניקיון מקיפים למשרדים,
+          בתים, עסקים ומרכזים מסחריים. אנחנו מאמינים שניקיון הוא הרבה מעבר לניגוב
+          משטחים — זו רמת שירות, אמינות ותשומת לב לפרטים הקטנים. הצוות שלנו מיומן,
+          אדיב ומצויד בטכנולוגיה וציוד מקצועי מהמתקדמים בשוק, כדי להעניק לכם תוצאה
+          מושלמת בכל ביקור.
+        </p>
+
+        <div class="about__features" data-reveal-group>
+          <div class="feature-card" data-reveal-item>
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="30" height="30" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></svg>
+            </div>
+            <h3 class="feature-card__title">ציוד מקצועי מתקדם</h3>
+            <p class="feature-card__desc">טכנולוגיית ניקוי עדכנית לתוצאות מושלמות</p>
+          </div>
+
+          <div class="feature-card" data-reveal-item>
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="30" height="30" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20c.5-3.5 2.7-5.5 5.5-5.5S14 16.5 14.5 20"/><circle cx="17" cy="9.5" r="2.5"/><path d="M16 14.7c2.5.2 4 1.9 4.5 4.3"/></g></svg>
+            </div>
+            <h3 class="feature-card__title">צוות מיומן ואמין</h3>
+            <p class="feature-card__desc">עובדים מנוסים, אדיבים ואחראים</p>
+          </div>
+
+          <div class="feature-card" data-reveal-item>
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="30" height="30" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2.5"/></g></svg>
+            </div>
+            <h3 class="feature-card__title">זמינות וגמישות</h3>
+            <p class="feature-card__desc">מתאימים את עצמנו ללוח הזמנים שלכם</p>
+          </div>
+
+          <div class="feature-card" data-reveal-item>
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="30" height="30" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12.5 11 15l4.5-5.5"/><path d="M12 3 4.5 6v5c0 4.5 3 8.5 7.5 10 4.5-1.5 7.5-5.5 7.5-10V6L12 3z"/></g></svg>
+            </div>
+            <h3 class="feature-card__title">מחירים הוגנים</h3>
+            <p class="feature-card__desc">שקיפות מלאה, בלי הפתעות</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SERVICES — horizontal scroll on desktop, vertical stack on mobile
+         ============================================================ -->
+    <section class="services" id="services">
+      <div class="services__stage" id="servicesStage">
+
+        <div class="services__header container">
+          <div>
+            <p class="section-eyebrow section-eyebrow--dark">השירותים שלנו</p>
+            <h2 class="section-title section-title--light">פתרון ניקיון לכל צורך</h2>
+          </div>
+          <div class="services__counter" aria-hidden="true" dir="ltr">
+            <span id="servicesCounterCurrent">01</span><span class="services__counter-sep">/</span><span>06</span>
+          </div>
+        </div>
+
+        <div class="services__viewport">
+          <div class="services__track" id="servicesTrack">
+
+            <article class="service-card">
+              <img class="service-card__img" src="assets/images/service-offices.jpg"
+                   alt="עמדת עבודה משרדית נקייה ומסודרת" decoding="async">
+              <div class="service-card__scrim" aria-hidden="true"></div>
+              <span class="service-card__num" aria-hidden="true">01</span>
+              <div class="service-card__body">
+                <h3 class="service-card__title">ניקוי משרדים</h3>
+                <p class="service-card__desc">שטחי עבודה נקיים ומטופחים לעסק שלכם, כל יום מחדש.</p>
+                <a href="#contact" class="service-card__link">לקבלת הצעת מחיר<span aria-hidden="true"> ←</span></a>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <img class="service-card__img" src="assets/images/service-carpets.jpg"
+                   alt="שטיח לבן נקי בסלון מעוצב" decoding="async">
+              <div class="service-card__scrim" aria-hidden="true"></div>
+              <span class="service-card__num" aria-hidden="true">02</span>
+              <div class="service-card__body">
+                <h3 class="service-card__title">ניקוי שטיחים וריפודים</h3>
+                <p class="service-card__desc">ניקוי עמוק ומקצועי שמחזיר לשטיחים ולריפודים את הברק המקורי שלהם.</p>
+                <a href="#contact" class="service-card__link">לקבלת הצעת מחיר<span aria-hidden="true"> ←</span></a>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <img class="service-card__img" src="assets/images/service-commercial.jpg"
+                   alt="חזית חנות מסחרית מוארת ונקייה" decoding="async">
+              <div class="service-card__scrim" aria-hidden="true"></div>
+              <span class="service-card__num" aria-hidden="true">03</span>
+              <div class="service-card__body">
+                <h3 class="service-card__title">מקומות מסחריים</h3>
+                <p class="service-card__desc">פתרונות ניקיון מותאמים אישית לחנויות, מסעדות ומרכזים מסחריים.</p>
+                <a href="#contact" class="service-card__link">לקבלת הצעת מחיר<span aria-hidden="true"> ←</span></a>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <img class="service-card__img" src="assets/images/service-homes.jpg"
+                   alt="סלון ביתי מרווח, נקי ומטופח" decoding="async">
+              <div class="service-card__scrim" aria-hidden="true"></div>
+              <span class="service-card__num" aria-hidden="true">04</span>
+              <div class="service-card__body">
+                <h3 class="service-card__title">ניקוי בתים</h3>
+                <p class="service-card__desc">בית נקי, רענן ומטופח — בלי שתצטרכו להתאמץ.</p>
+                <a href="#contact" class="service-card__link">לקבלת הצעת מחיר<span aria-hidden="true"> ←</span></a>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <img class="service-card__img" src="assets/images/service-windows.jpg"
+                   alt="חלון נקי ונוצץ עם נוף ירוק ושמש" decoding="async">
+              <div class="service-card__scrim" aria-hidden="true"></div>
+              <span class="service-card__num" aria-hidden="true">05</span>
+              <div class="service-card__body">
+                <h3 class="service-card__title">ניקוי חלונות</h3>
+                <p class="service-card__desc">חלונות נוצצים שמכניסים אור וניקיון לכל חלל.</p>
+                <a href="#contact" class="service-card__link">לקבלת הצעת מחיר<span aria-hidden="true"> ←</span></a>
+              </div>
+            </article>
+
+            <article class="service-card">
+              <img class="service-card__img" src="assets/images/service-general.jpg"
+                   alt="מכונת שטיפה בלחץ מקצועית" decoding="async">
+              <div class="service-card__scrim" aria-hidden="true"></div>
+              <span class="service-card__num" aria-hidden="true">06</span>
+              <div class="service-card__body">
+                <h3 class="service-card__title">ניקוי כללי ותחזוקה</h3>
+                <p class="service-card__desc">פתרון כולל לכל צורכי הניקיון והתחזוקה השוטפת של העסק או הבית שלכם.</p>
+                <a href="#contact" class="service-card__link">לקבלת הצעת מחיר<span aria-hidden="true"> ←</span></a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="services__progress container" aria-hidden="true">
+          <div class="services__progress-rail">
+            <div class="services__progress-bar" id="servicesProgressBar"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PROCESS — איך זה עובד
+         ============================================================ -->
+    <section class="process section section--light" id="process">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="section-eyebrow">פשוט ונוח</p>
+          <h2 class="section-title">איך זה עובד</h2>
+        </div>
+
+        <ol class="process__steps" data-reveal-group>
+          <li class="process-step" data-reveal-item>
+            <span class="process-step__num" aria-hidden="true">01</span>
+            <h3 class="process-step__title">יצירת קשר</h3>
+            <p class="process-step__desc">משאירים פרטים או מתקשרים אלינו</p>
+          </li>
+          <li class="process-step" data-reveal-item>
+            <span class="process-step__num" aria-hidden="true">02</span>
+            <h3 class="process-step__title">תיאום והצעת מחיר</h3>
+            <p class="process-step__desc">מגיעים לבדוק את השטח ומספקים הצעת מחיר שקופה</p>
+          </li>
+          <li class="process-step" data-reveal-item>
+            <span class="process-step__num" aria-hidden="true">03</span>
+            <h3 class="process-step__title">ביצוע העבודה</h3>
+            <p class="process-step__desc">הצוות שלנו מבצע את הניקיון במלוא המקצועיות</p>
+          </li>
+          <li class="process-step" data-reveal-item>
+            <span class="process-step__num" aria-hidden="true">04</span>
+            <h3 class="process-step__title">בדיקת שביעות רצון</h3>
+            <p class="process-step__desc">מוודאים שהכל מושלם לפני שאנחנו עוזבים</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TESTIMONIALS
+         !!! SAMPLE CONTENT — replace with real reviews before launch.
+         ============================================================ -->
+    <section class="testimonials section section--silver" id="testimonials">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="section-eyebrow">לקוחות ממליצים</p>
+          <h2 class="section-title">מה אומרים עלינו</h2>
+        </div>
+
+        <div class="testimonials__slider" id="testimonialSlider" data-reveal>
+          <div class="testimonials__viewport">
+            <div class="testimonials__track" id="testimonialTrack">
+              <figure class="testimonial-card">
+                <blockquote>"שירות מעולה ואמין, הצוות תמיד מגיע בזמן והתוצאה מושלמת."</blockquote>
+                <figcaption>— לקוח, משרד עורכי דין</figcaption>
+              </figure>
+              <figure class="testimonial-card">
+                <blockquote>"השטיחים אצלנו בבית נראים כמו חדשים. ממליצה בחום!"</blockquote>
+                <figcaption>— לקוחה פרטית</figcaption>
+              </figure>
+              <figure class="testimonial-card">
+                <blockquote>"עובדים איתם כבר שנה במשרדים שלנו — מקצועיות ברמה גבוהה."</blockquote>
+                <figcaption>— מנהל חברה</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div class="testimonials__controls">
+            <button class="testimonials__arrow" id="testimonialPrev" aria-label="המלצה קודמת">
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="m10 6 6 6-6 6"/></svg>
+            </button>
+            <div class="testimonials__dots" id="testimonialDots" role="tablist" aria-label="בחירת המלצה"></div>
+            <button class="testimonials__arrow" id="testimonialNext" aria-label="המלצה הבאה">
+              <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="m14 6-6 6 6 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT / CTA
+         ============================================================ -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section-head section-head--dark" data-reveal>
+          <h2 class="section-title">מוכנים להתחיל?</h2>
+          <p class="contact__subtitle">צרו קשר עוד היום לקבלת הצעת מחיר חינם וללא התחייבות</p>
+        </div>
+
+        <div class="contact__grid">
+
+          <!-- TODO: front-end only. Connect the submit handler in js/main.js
+               to email / CRM / Netlify Forms / Formspree before launch. -->
+          <form class="contact__form" id="contactForm" data-reveal novalidate>
+            <div class="form-field">
+              <label for="fullName">שם מלא</label>
+              <input type="text" id="fullName" name="fullName" autocomplete="name" required placeholder="ישראל ישראלי">
+            </div>
+
+            <div class="form-field">
+              <label for="phone">טלפון</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" required placeholder="050-000-0000" class="ltr-input">
+            </div>
+
+            <div class="form-field">
+              <label for="serviceType">סוג שירות</label>
+              <select id="serviceType" name="serviceType" required>
+                <option value="" disabled selected>בחרו סוג שירות</option>
+                <option value="offices">משרדים</option>
+                <option value="carpets">שטיחים וריפודים</option>
+                <option value="commercial">מקומות מסחריים</option>
+                <option value="homes">בתים</option>
+                <option value="other">אחר</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="message">הודעה</label>
+              <textarea id="message" name="message" rows="4" placeholder="ספרו לנו במה נוכל לעזור..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--lg contact__submit">שליחה</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="contact__info" data-reveal>
+            <h3 class="contact__info-title">או פשוט דברו איתנו</h3>
+
+            <a href="tel:+972502543069" class="contact-line">
+              <span class="contact-line__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+              </span>
+              <span class="contact-line__text">
+                <span class="contact-line__label">טלפון</span>
+                <bdi dir="ltr" class="contact-line__value">050-254-3069</bdi>
+              </span>
+            </a>
+
+            <a href="https://wa.me/972502543069" target="_blank" rel="noopener" class="contact-line">
+              <span class="contact-line__icon contact-line__icon--wa" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.5.1-.7l.5-.6c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.4 3.9 2.6 1.1 2.6.8 3.1.7.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2 0-.1-.2-.2-.4-.3z"/></svg>
+              </span>
+              <span class="contact-line__text">
+                <span class="contact-line__label">וואטסאפ</span>
+                <bdi dir="ltr" class="contact-line__value">050-254-3069</bdi>
+              </span>
+            </a>
+
+            <!-- PLACEHOLDER email — replace with the real address -->
+            <a href="mailto:info@thcleanpro.co.il" class="contact-line">
+              <span class="contact-line__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm8 7L4 6v12h16V6l-8 5zm0-2.2L19.2 5H4.8L12 8.8z"/></svg>
+              </span>
+              <span class="contact-line__text">
+                <span class="contact-line__label">אימייל</span>
+                <bdi dir="ltr" class="contact-line__value">info@thcleanpro.co.il</bdi>
+              </span>
+            </a>
+
+            <div class="contact-line contact-line--static">
+              <span class="contact-line__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></g></svg>
+              </span>
+              <span class="contact-line__text">
+                <span class="contact-line__label">כתובת</span>
+                <span class="contact-line__value">ניצנים 6, אשקלון</span>
+              </span>
+            </div>
+
+            <div class="contact__hours">
+              <h4>שעות פעילות</h4>
+              <p>ימים א'–ה': 08:00–19:00<br>יום ו': 08:00–13:00</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+
+        <div class="footer__brand">
+          <!-- TODO: replace with <img src="assets/images/logo.png" alt="T.H Clean Pro"> -->
+          <a href="#hero" class="navbar__logo footer__logo" aria-label="T.H Clean Pro — חזרה לראש העמוד">
+            <span class="logo-mark" aria-hidden="true">T.H</span>
+            <span class="logo-text">CLEAN&nbsp;PRO</span>
+          </a>
+          <p class="footer__tagline" dir="ltr">CLEANER SPACES. BETTER PLACES.</p>
+          <p class="footer__license">עוסק מורשה מס' <bdi dir="ltr">213207871</bdi></p>
+
+          <!-- Site credit — links to the builder's site in a new tab -->
+          <a class="built-by" href="https://kfir-ai.com" target="_blank"
+             rel="noopener" aria-label="האתר נבנה על ידי Kfir-AI — מעבר לאתר">
+            <img class="built-by__logo" src="assets/images/kfir-ai-logo.png"
+                 alt="Kfir-AI" width="340" height="262" loading="lazy" decoding="async">
+            <span class="built-by__text">
+              האתר נבנה על ידי <bdi dir="ltr">Kfir-ai.com</bdi>
+            </span>
+          </a>
+        </div>
+
+        <nav class="footer__col" aria-label="ניווט מהיר">
+          <h4>ניווט מהיר</h4>
+          <ul>
+            <li><a href="#about">מי אנחנו</a></li>
+            <li><a href="#services">שירותים</a></li>
+            <li><a href="#process">איך זה עובד</a></li>
+            <li><a href="#testimonials">לקוחות ממליצים</a></li>
+            <li><a href="#contact">צור קשר</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer__col" aria-label="שירותים">
+          <h4>השירותים שלנו</h4>
+          <ul>
+            <li><a href="#services">ניקוי משרדים</a></li>
+            <li><a href="#services">שטיחים וריפודים</a></li>
+            <li><a href="#services">מקומות מסחריים</a></li>
+            <li><a href="#services">ניקוי בתים</a></li>
+            <li><a href="#services">ניקוי חלונות</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__col">
+          <h4>יצירת קשר</h4>
+          <ul class="footer__contact">
+            <li><a href="tel:+972502543069"><bdi dir="ltr">050-254-3069</bdi></a></li>
+            <!-- PLACEHOLDER email -->
+            <li><a href="mailto:info@thcleanpro.co.il"><bdi dir="ltr">info@thcleanpro.co.il</bdi></a></li>
+            <li>ניצנים 6, אשקלון</li>
+          </ul>
+          <div class="footer__social">
+            <!-- PLACEHOLDER social links -->
+            <a href="#" aria-label="פייסבוק">
+              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.2-1.5 1.5-1.5h1.4V4.9c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.9V11H8v3h2.5v7h3z"/></svg>
+            </a>
+            <a href="#" aria-label="אינסטגרם">
+              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></g></svg>
+            </a>
+            <a href="https://wa.me/972502543069" target="_blank" rel="noopener" aria-label="וואטסאפ">
+              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.5.1-.7l.5-.6c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.4 3.9 2.6 1.1 2.6.8 3.1.7.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2 0-.1-.2-.2-.4-.3z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 T.H Clean Pro. כל הזכויות שמורות.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp button -->
+  <a href="https://wa.me/972502543069" target="_blank" rel="noopener"
+     class="whatsapp-fab" aria-label="שליחת הודעת וואטסאפ">
+    <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4 0-.5.1-.7l.5-.6c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.4 3.9 2.6 1.1 2.6.8 3.1.7.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2 0-.1-.2-.2-.4-.3z"/></svg>
+  </a>
+
+  <!-- GSAP + ScrollTrigger (CDN) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js?v=13"></script>
+</body>
+</html>
